@@ -36,8 +36,7 @@ export function PureMessageActions({
   const textFromParts = message.parts
     ?.filter((part) => part.type === "text")
     .map((part) => part.text)
-    .join("
-")
+    .join("\n")
     .trim();
 
   const handleCopy = async () => {
