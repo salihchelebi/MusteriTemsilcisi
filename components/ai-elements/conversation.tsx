@@ -132,9 +132,7 @@ export const messagesToMarkdown = (
     message: ConversationMessage,
     index: number
   ) => string = defaultFormatMessage
-): string => messages.map((msg, i) => formatMessage(msg, i)).join("
-
-");
+): string => messages.map((msg, i) => formatMessage(msg, i)).join("\n\n");
 
 export const ConversationDownload = ({
   messages,
